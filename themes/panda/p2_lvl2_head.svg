@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70">
+  <!-- Baby Panda Head - Level 2 (with flower) -->
+  <!-- Left ear -->
+  <circle cx="18" cy="16" r="10" fill="#222"/>
+  <!-- Right ear -->
+  <circle cx="52" cy="16" r="10" fill="#222"/>
+  <!-- Inner ears -->
+  <circle cx="18" cy="16" r="5" fill="#444"/>
+  <circle cx="52" cy="16" r="5" fill="#444"/>
+  <!-- Head -->
+  <ellipse cx="35" cy="38" rx="28" ry="26" fill="#fff"/>
+  <!-- Eye patches -->
+  <ellipse cx="24" cy="34" rx="10" ry="11" fill="#222"/>
+  <ellipse cx="46" cy="34" rx="10" ry="11" fill="#222"/>
+  <!-- Eyes (big and sparkly) -->
+  <circle cx="24" cy="33" r="7" fill="#fff"/>
+  <circle cx="46" cy="33" r="7" fill="#fff"/>
+  <circle cx="26" cy="31" r="4" fill="#111"/>
+  <circle cx="48" cy="31" r="4" fill="#111"/>
+  <!-- Eye sparkles -->
+  <circle cx="28" cy="29" r="1.8" fill="#fff"/>
+  <circle cx="50" cy="29" r="1.8" fill="#fff"/>
+  <circle cx="24" cy="33" r="1" fill="#fff"/>
+  <circle cx="46" cy="33" r="1" fill="#fff"/>
+  <!-- Nose -->
+  <ellipse cx="35" cy="42" rx="4" ry="3" fill="#333"/>
+  <!-- Mouth -->
+  <path d="M30 46 Q35 51 40 46" stroke="#333" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Blush cheeks -->
+  <ellipse cx="15" cy="42" rx="5" ry="3" fill="#FFB6C1" opacity="0.6"/>
+  <ellipse cx="55" cy="42" rx="5" ry="3" fill="#FFB6C1" opacity="0.6"/>
+  <!-- Flower accessory on right ear -->
+  <g transform="translate(52, 8)">
+    <!-- Petals -->
+    <circle cx="0" cy="-5" r="3.5" fill="#FF69B4"/>
+    <circle cx="4.5" cy="-1.5" r="3.5" fill="#FF69B4"/>
+    <circle cx="3" cy="4" r="3.5" fill="#FF69B4"/>
+    <circle cx="-3" cy="4" r="3.5" fill="#FF69B4"/>
+    <circle cx="-4.5" cy="-1.5" r="3.5" fill="#FF69B4"/>
+    <!-- Flower center -->
+    <circle cx="0" cy="0" r="3" fill="#FFD700"/>
+  </g>
+</svg>

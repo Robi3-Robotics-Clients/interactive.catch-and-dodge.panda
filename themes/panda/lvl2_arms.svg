@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 60">
+  <!-- Left arm -->
+  <!-- Shoulder patch -->
+  <circle cx="8" cy="10" r="7" fill="#2D2D2D"/>
+  <!-- Arm -->
+  <rect x="3" y="10" width="12" height="36" rx="6" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Paw -->
+  <ellipse cx="9" cy="48" rx="6" ry="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Paw pad -->
+  <ellipse cx="9" cy="49" rx="3" ry="2.5" fill="#F5D6D6"/>
+  <!-- Green wristband -->
+  <rect x="2" y="36" width="14" height="8" rx="3" fill="#4CAF50" stroke="#388E3C" stroke-width="1"/>
+  <!-- Wristband bamboo detail -->
+  <line x1="5" y1="38" x2="5" y2="42" stroke="#388E3C" stroke-width="0.7" opacity="0.5"/>
+  <line x1="9" y1="37" x2="9" y2="43" stroke="#388E3C" stroke-width="0.7" opacity="0.5"/>
+  <line x1="13" y1="38" x2="13" y2="42" stroke="#388E3C" stroke-width="0.7" opacity="0.5"/>
+  <!-- Small leaf on wristband -->
+  <path d="M14 38 Q17 35 16 34 Q14 36 13 38" fill="#66BB6A" opacity="0.8"/>
+
+  <!-- Right arm -->
+  <!-- Shoulder patch -->
+  <circle cx="32" cy="10" r="7" fill="#2D2D2D"/>
+  <!-- Arm -->
+  <rect x="25" y="10" width="12" height="36" rx="6" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Paw -->
+  <ellipse cx="31" cy="48" rx="6" ry="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Paw pad -->
+  <ellipse cx="31" cy="49" rx="3" ry="2.5" fill="#F5D6D6"/>
+  <!-- Green wristband -->
+  <rect x="24" y="36" width="14" height="8" rx="3" fill="#4CAF50" stroke="#388E3C" stroke-width="1"/>
+  <!-- Wristband bamboo detail -->
+  <line x1="27" y1="38" x2="27" y2="42" stroke="#388E3C" stroke-width="0.7" opacity="0.5"/>
+  <line x1="31" y1="37" x2="31" y2="43" stroke="#388E3C" stroke-width="0.7" opacity="0.5"/>
+  <line x1="35" y1="38" x2="35" y2="42" stroke="#388E3C" stroke-width="0.7" opacity="0.5"/>
+  <!-- Small leaf on wristband -->
+  <path d="M36 38 Q39 35 38 34 Q36 36 35 38" fill="#66BB6A" opacity="0.8"/>
+</svg>

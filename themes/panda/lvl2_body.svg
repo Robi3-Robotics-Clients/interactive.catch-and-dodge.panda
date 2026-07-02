@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 80">
+  <!-- Neck -->
+  <rect x="22" y="0" width="16" height="10" rx="3" fill="#FFFFFF"/>
+
+  <!-- Body base (white torso) -->
+  <ellipse cx="30" cy="48" rx="24" ry="32" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- Black belly patch -->
+  <ellipse cx="30" cy="52" rx="15" ry="20" fill="#2D2D2D"/>
+  <ellipse cx="30" cy="48" rx="10" ry="14" fill="#4A4A4A" opacity="0.3"/>
+
+  <!-- Green bamboo vest -->
+  <path d="M12 22 Q14 18 22 16 L30 14 L38 16 Q46 18 48 22 L50 40 L48 62 Q42 72 30 74 Q18 72 12 62 L10 40 Z" fill="#4CAF50" stroke="#388E3C" stroke-width="1.2" opacity="0.85"/>
+
+  <!-- Vest opening (V-neck) -->
+  <path d="M22 16 L30 32 L38 16" fill="#2D2D2D" opacity="0.3"/>
+
+  <!-- Bamboo pattern lines on vest -->
+  <line x1="18" y1="28" x2="18" y2="64" stroke="#388E3C" stroke-width="0.8" opacity="0.5"/>
+  <line x1="30" y1="32" x2="30" y2="70" stroke="#388E3C" stroke-width="0.8" opacity="0.5"/>
+  <line x1="42" y1="28" x2="42" y2="64" stroke="#388E3C" stroke-width="0.8" opacity="0.5"/>
+  <!-- Bamboo node marks -->
+  <line x1="15" y1="36" x2="21" y2="36" stroke="#388E3C" stroke-width="0.8" opacity="0.4"/>
+  <line x1="15" y1="50" x2="21" y2="50" stroke="#388E3C" stroke-width="0.8" opacity="0.4"/>
+  <line x1="39" y1="36" x2="45" y2="36" stroke="#388E3C" stroke-width="0.8" opacity="0.4"/>
+  <line x1="39" y1="50" x2="45" y2="50" stroke="#388E3C" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- Small leaf accents -->
+  <path d="M16 42 Q12 38 14 36 Q17 39 18 42" fill="#66BB6A" opacity="0.7"/>
+  <path d="M44 42 Q48 38 46 36 Q43 39 42 42" fill="#66BB6A" opacity="0.7"/>
+
+  <!-- Belt/waist tie -->
+  <rect x="12" y="58" width="36" height="4" rx="2" fill="#8D6E2E" stroke="#6D5420" stroke-width="0.5"/>
+  <circle cx="30" cy="60" r="2.5" fill="#C4A24E" stroke="#A6882E" stroke-width="0.5"/>
+</svg>

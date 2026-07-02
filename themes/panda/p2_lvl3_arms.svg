@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 50">
+  <!-- Baby Panda Arms - Level 3 (power gauntlets with pink energy glow) -->
+  <defs>
+    <!-- Pink glow filter -->
+    <filter id="p2glowArms3" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="p2gauntlet3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D0D0D0"/>
+      <stop offset="50%" stop-color="#A8A8A8"/>
+      <stop offset="100%" stop-color="#888"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left arm -->
+  <ellipse cx="8" cy="20" rx="7" ry="16" fill="#222" transform="rotate(-10 8 20)"/>
+  <!-- Right arm -->
+  <ellipse cx="27" cy="20" rx="7" ry="16" fill="#222" transform="rotate(10 27 20)"/>
+
+  <!-- Left gauntlet -->
+  <rect x="1" y="22" width="14" height="16" rx="4" fill="url(#p2gauntlet3)" stroke="#999" stroke-width="0.8"/>
+  <!-- Gauntlet armor lines -->
+  <line x1="2" y1="26" x2="14" y2="26" stroke="#B0B0B0" stroke-width="0.7"/>
+  <line x1="2" y1="30" x2="14" y2="30" stroke="#B0B0B0" stroke-width="0.7"/>
+  <line x1="2" y1="34" x2="14" y2="34" stroke="#B0B0B0" stroke-width="0.7"/>
+  <!-- Left gauntlet pink gem -->
+  <circle cx="8" cy="30" r="3" fill="#FF69B4" filter="url(#p2glowArms3)"/>
+  <circle cx="8" cy="30" r="1.8" fill="#FFB6C1"/>
+  <circle cx="7.5" cy="29" r="0.8" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Right gauntlet -->
+  <rect x="20" y="22" width="14" height="16" rx="4" fill="url(#p2gauntlet3)" stroke="#999" stroke-width="0.8"/>
+  <!-- Gauntlet armor lines -->
+  <line x1="21" y1="26" x2="33" y2="26" stroke="#B0B0B0" stroke-width="0.7"/>
+  <line x1="21" y1="30" x2="33" y2="30" stroke="#B0B0B0" stroke-width="0.7"/>
+  <line x1="21" y1="34" x2="33" y2="34" stroke="#B0B0B0" stroke-width="0.7"/>
+  <!-- Right gauntlet pink gem -->
+  <circle cx="27" cy="30" r="3" fill="#FF69B4" filter="url(#p2glowArms3)"/>
+  <circle cx="27" cy="30" r="1.8" fill="#FFB6C1"/>
+  <circle cx="26.5" cy="29" r="0.8" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Pink energy glow around gauntlets -->
+  <ellipse cx="8" cy="30" rx="10" ry="10" fill="#FF69B4" opacity="0.08"/>
+  <ellipse cx="27" cy="30" rx="10" ry="10" fill="#FF69B4" opacity="0.08"/>
+
+  <!-- Paw pads (peeking below gauntlets) -->
+  <circle cx="7" cy="40" r="4" fill="#555"/>
+  <circle cx="28" cy="40" r="4" fill="#555"/>
+  <!-- Tiny toe beans -->
+  <circle cx="4" cy="38" r="1.2" fill="#777"/>
+  <circle cx="7" cy="36.5" r="1.2" fill="#777"/>
+  <circle cx="10" cy="38" r="1.2" fill="#777"/>
+  <circle cx="25" cy="38" r="1.2" fill="#777"/>
+  <circle cx="28" cy="36.5" r="1.2" fill="#777"/>
+  <circle cx="31" cy="38" r="1.2" fill="#777"/>
+
+  <!-- Energy sparkle effects -->
+  <circle cx="2" cy="24" r="1" fill="#FF69B4" opacity="0.6"/>
+  <circle cx="14" cy="36" r="0.8" fill="#FF69B4" opacity="0.5"/>
+  <circle cx="20" cy="24" r="1" fill="#FF69B4" opacity="0.6"/>
+  <circle cx="34" cy="36" r="0.8" fill="#FF69B4" opacity="0.5"/>
+</svg>

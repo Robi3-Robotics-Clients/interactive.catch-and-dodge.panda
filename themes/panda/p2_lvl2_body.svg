@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 70">
+  <!-- Baby Panda Body - Level 2 (with pink scarf) -->
+  <!-- Body -->
+  <ellipse cx="25" cy="38" rx="22" ry="28" fill="#fff"/>
+  <!-- Belly patch -->
+  <ellipse cx="25" cy="42" rx="14" ry="18" fill="#f0f0f0"/>
+  <!-- Black shoulder patches -->
+  <ellipse cx="8" cy="22" rx="8" ry="10" fill="#222"/>
+  <ellipse cx="42" cy="22" rx="8" ry="10" fill="#222"/>
+  <!-- Pink scarf/ribbon around neck -->
+  <path d="M8 14 Q25 20 42 14" stroke="#FF69B4" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M8 14 Q25 22 42 14" stroke="#FF1493" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Scarf bow on the side -->
+  <g transform="translate(38, 16)">
+    <ellipse cx="-4" cy="0" rx="5" ry="3" fill="#FF69B4" transform="rotate(-20)"/>
+    <ellipse cx="4" cy="0" rx="5" ry="3" fill="#FF69B4" transform="rotate(20)"/>
+    <circle cx="0" cy="0" r="2" fill="#FF1493"/>
+    <!-- Ribbon tails -->
+    <path d="M-1 2 Q-3 8 -5 12" stroke="#FF69B4" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M1 2 Q3 8 5 12" stroke="#FF69B4" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Feet -->
+  <ellipse cx="16" cy="63" rx="8" ry="6" fill="#222"/>
+  <ellipse cx="34" cy="63" rx="8" ry="6" fill="#222"/>
+  <!-- Foot pads -->
+  <ellipse cx="16" cy="64" rx="4" ry="3" fill="#555"/>
+  <ellipse cx="34" cy="64" rx="4" ry="3" fill="#555"/>
+</svg>

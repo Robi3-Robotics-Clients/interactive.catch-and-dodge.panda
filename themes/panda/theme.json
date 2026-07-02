@@ -1,0 +1,58 @@
+{
+  "themeName": "Panda Bamboo Adventure",
+  "background": {
+    "level1": "themes/panda/bg_lvl1.svg",
+    "level2": "themes/panda/bg_lvl2.svg",
+    "level3": "themes/panda/bg_lvl3.svg"
+  },
+  "settings": {
+    "defaultLives": 3,
+    "lifeItemSpawnChance": 0.05
+  },
+  "items": {
+    "catch": [
+      "themes/panda/catch1.svg",
+      "themes/panda/catch2.svg",
+      "themes/panda/catch3.svg"
+    ],
+    "dodge": [
+      "themes/panda/dodge1.svg",
+      "themes/panda/dodge2.svg",
+      "themes/panda/dodge3.svg"
+    ]
+  },
+  "player1": {
+    "level1": {
+      "head": "themes/panda/lvl1_head.svg",
+      "body": "themes/panda/lvl1_body.svg",
+      "arms": "themes/panda/lvl1_arms.svg"
+    },
+    "level2": {
+      "head": "themes/panda/lvl2_head.svg",
+      "body": "themes/panda/lvl2_body.svg",
+      "arms": "themes/panda/lvl2_arms.svg"
+    },
+    "level3": {
+      "head": "themes/panda/lvl3_head.svg",
+      "body": "themes/panda/lvl3_body.svg",
+      "arms": "themes/panda/lvl3_arms.svg"
+    }
+  },
+  "player2": {
+    "level1": {
+      "head": "themes/panda/p2_lvl1_head.svg",
+      "body": "themes/panda/p2_lvl1_body.svg",
+      "arms": "themes/panda/p2_lvl1_arms.svg"
+    },
+    "level2": {
+      "head": "themes/panda/p2_lvl2_head.svg",
+      "body": "themes/panda/p2_lvl2_body.svg",
+      "arms": "themes/panda/p2_lvl2_arms.svg"
+    },
+    "level3": {
+      "head": "themes/panda/p2_lvl3_head.svg",
+      "body": "themes/panda/p2_lvl3_body.svg",
+      "arms": "themes/panda/p2_lvl3_arms.svg"
+    }
+  }
+}

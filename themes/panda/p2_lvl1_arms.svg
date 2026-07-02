@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 50">
+  <!-- Baby Panda Arms - Level 1 -->
+  <!-- Left arm (chubby and small) -->
+  <ellipse cx="8" cy="20" rx="7" ry="16" fill="#222" transform="rotate(-10 8 20)"/>
+  <!-- Right arm -->
+  <ellipse cx="27" cy="20" rx="7" ry="16" fill="#222" transform="rotate(10 27 20)"/>
+  <!-- Paw pads -->
+  <circle cx="7" cy="34" r="4" fill="#555"/>
+  <circle cx="28" cy="34" r="4" fill="#555"/>
+  <!-- Tiny toe beans on left paw -->
+  <circle cx="4" cy="32" r="1.2" fill="#777"/>
+  <circle cx="7" cy="30.5" r="1.2" fill="#777"/>
+  <circle cx="10" cy="32" r="1.2" fill="#777"/>
+  <!-- Tiny toe beans on right paw -->
+  <circle cx="25" cy="32" r="1.2" fill="#777"/>
+  <circle cx="28" cy="30.5" r="1.2" fill="#777"/>
+  <circle cx="31" cy="32" r="1.2" fill="#777"/>
+</svg>

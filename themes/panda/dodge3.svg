@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Shadow -->
+  <ellipse cx="50" cy="94" rx="25" ry="4" fill="rgba(0,0,0,0.1)"/>
+
+  <!-- Cloud body - dark storm cloud -->
+  <ellipse cx="50" cy="35" rx="35" ry="18" fill="#3D3D4A"/>
+  <circle cx="25" cy="38" r="16" fill="#3D3D4A"/>
+  <circle cx="75" cy="38" r="16" fill="#3D3D4A"/>
+  <circle cx="38" cy="25" r="18" fill="#454555"/>
+  <circle cx="62" cy="22" r="20" fill="#454555"/>
+  <circle cx="50" cy="28" r="16" fill="#3D3D4A"/>
+  <!-- Cloud bottom flat -->
+  <rect x="14" y="38" width="72" height="12" rx="4" fill="#333340"/>
+
+  <!-- Cloud highlights -->
+  <circle cx="38" cy="22" r="10" fill="#50506A" opacity="0.5"/>
+  <circle cx="62" cy="19" r="12" fill="#50506A" opacity="0.4"/>
+
+  <!-- Lightning bolt - bright yellow -->
+  <polygon points="52,48 42,65 50,65 38,85 48,85 44,96 65,60 55,60 68,48"
+           fill="#FFD700" stroke="#E6A800" stroke-width="1" stroke-linejoin="round"/>
+  <!-- Lightning inner glow -->
+  <polygon points="54,52 46,63 52,63 42,78 50,68 46,63 56,55"
+           fill="#FFEC80" opacity="0.7"/>
+
+  <!-- Small spark near cloud -->
+  <circle cx="30" cy="50" r="2" fill="#FFD700" opacity="0.6"/>
+  <circle cx="72" cy="52" r="1.5" fill="#FFD700" opacity="0.5"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 70">
+  <!-- Baby Panda Body - Level 3 (sparkly armor with pink energy glow) -->
+  <defs>
+    <!-- Pink energy glow filter -->
+    <filter id="p2glow3" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <!-- Armor gradient -->
+    <linearGradient id="p2armor3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8E8E8"/>
+      <stop offset="50%" stop-color="#C0C0C0"/>
+      <stop offset="100%" stop-color="#A8A8A8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pink energy aura behind body -->
+  <ellipse cx="25" cy="38" rx="26" ry="32" fill="#FF69B4" opacity="0.12"/>
+  <ellipse cx="25" cy="38" rx="24" ry="30" fill="#FF69B4" opacity="0.08"/>
+
+  <!-- Body base (round and chubby) -->
+  <ellipse cx="25" cy="38" rx="22" ry="28" fill="#fff"/>
+  <!-- Belly patch -->
+  <ellipse cx="25" cy="42" rx="14" ry="18" fill="#f0f0f0"/>
+  <!-- Black shoulder patches -->
+  <ellipse cx="8" cy="22" rx="8" ry="10" fill="#222"/>
+  <ellipse cx="42" cy="22" rx="8" ry="10" fill="#222"/>
+
+  <!-- Sparkly armor chest plate -->
+  <path d="M10 20 Q25 14 40 20 L38 48 Q25 54 12 48 Z" fill="url(#p2armor3)" stroke="#B0B0B0" stroke-width="0.8" opacity="0.85"/>
+  <!-- Armor highlight line -->
+  <path d="M14 22 Q25 17 36 22" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.6"/>
+  <!-- Armor center gem (pink) -->
+  <circle cx="25" cy="32" r="4" fill="#FF69B4" filter="url(#p2glow3)"/>
+  <circle cx="25" cy="32" r="2.5" fill="#FFB6C1"/>
+  <circle cx="24" cy="31" r="1" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Armor side gems -->
+  <circle cx="15" cy="36" r="2" fill="#FF69B4" opacity="0.7"/>
+  <circle cx="35" cy="36" r="2" fill="#FF69B4" opacity="0.7"/>
+
+  <!-- Sparkle effects on armor -->
+  <g opacity="0.8">
+    <!-- Sparkle 1 -->
+    <line x1="18" y1="25" x2="18" y2="29" stroke="#FFF" stroke-width="1" stroke-linecap="round"/>
+    <line x1="16" y1="27" x2="20" y2="27" stroke="#FFF" stroke-width="1" stroke-linecap="round"/>
+    <!-- Sparkle 2 -->
+    <line x1="33" y1="40" x2="33" y2="44" stroke="#FFF" stroke-width="1" stroke-linecap="round"/>
+    <line x1="31" y1="42" x2="35" y2="42" stroke="#FFF" stroke-width="1" stroke-linecap="round"/>
+    <!-- Sparkle 3 -->
+    <line x1="20" y1="44" x2="20" y2="47" stroke="#FFB6C1" stroke-width="0.8" stroke-linecap="round"/>
+    <line x1="18.5" y1="45.5" x2="21.5" y2="45.5" stroke="#FFB6C1" stroke-width="0.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Pink energy wisps -->
+  <path d="M6 30 Q2 36 6 42" stroke="#FF69B4" stroke-width="1.2" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M44 30 Q48 36 44 42" stroke="#FF69B4" stroke-width="1.2" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <circle cx="4" cy="36" r="1.5" fill="#FF69B4" opacity="0.4"/>
+  <circle cx="46" cy="36" r="1.5" fill="#FF69B4" opacity="0.4"/>
+
+  <!-- Feet -->
+  <ellipse cx="16" cy="63" rx="8" ry="6" fill="#222"/>
+  <ellipse cx="34" cy="63" rx="8" ry="6" fill="#222"/>
+  <!-- Foot pads -->
+  <ellipse cx="16" cy="64" rx="4" ry="3" fill="#555"/>
+  <ellipse cx="34" cy="64" rx="4" ry="3" fill="#555"/>
+  <!-- Foot glow -->
+  <ellipse cx="16" cy="63" rx="10" ry="7" fill="#FF69B4" opacity="0.08"/>
+  <ellipse cx="34" cy="63" rx="10" ry="7" fill="#FF69B4" opacity="0.08"/>
+</svg>

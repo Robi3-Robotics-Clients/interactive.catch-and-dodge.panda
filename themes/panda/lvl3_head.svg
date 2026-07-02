@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#69F0AE" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#69F0AE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crownGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#FFA000"/>
+    </linearGradient>
+    <linearGradient id="lensGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#69F0AE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00C853" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Energy glow behind head -->
+  <ellipse cx="40" cy="40" rx="38" ry="36" fill="url(#glow3)"/>
+
+  <!-- Shadow -->
+  <ellipse cx="40" cy="76" rx="22" ry="4" fill="rgba(0,0,0,0.1)"/>
+
+  <!-- Left ear -->
+  <circle cx="18" cy="24" r="12" fill="#2D2D2D"/>
+  <circle cx="18" cy="24" r="7" fill="#4A4A4A"/>
+  <!-- Ear energy ring -->
+  <circle cx="18" cy="24" r="10" fill="none" stroke="#69F0AE" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Right ear -->
+  <circle cx="62" cy="24" r="12" fill="#2D2D2D"/>
+  <circle cx="62" cy="24" r="7" fill="#4A4A4A"/>
+  <!-- Ear energy ring -->
+  <circle cx="62" cy="24" r="10" fill="none" stroke="#69F0AE" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Head base (white face) -->
+  <ellipse cx="40" cy="48" rx="28" ry="26" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- Cool sunglasses -->
+  <!-- Bridge -->
+  <rect x="36" y="40" width="8" height="3" rx="1.5" fill="#1A1A1A"/>
+  <!-- Left lens -->
+  <path d="M16 37 Q16 33 22 33 L36 33 Q40 33 40 37 L40 44 Q40 48 36 48 L22 48 Q16 48 16 44 Z" fill="url(#lensGrad)" stroke="#1A1A1A" stroke-width="1.5"/>
+  <!-- Right lens -->
+  <path d="M40 37 Q40 33 44 33 L58 33 Q64 33 64 37 L64 44 Q64 48 58 48 L44 48 Q40 48 40 44 Z" fill="url(#lensGrad)" stroke="#1A1A1A" stroke-width="1.5"/>
+  <!-- Lens shine -->
+  <ellipse cx="24" cy="38" rx="5" ry="3" fill="#FFFFFF" opacity="0.3" transform="rotate(-15, 24, 38)"/>
+  <ellipse cx="50" cy="38" rx="5" ry="3" fill="#FFFFFF" opacity="0.3" transform="rotate(-15, 50, 38)"/>
+  <!-- Lens glow dots -->
+  <circle cx="20" cy="44" r="1.5" fill="#B9F6CA" opacity="0.8"/>
+  <circle cx="58" cy="44" r="1.5" fill="#B9F6CA" opacity="0.8"/>
+
+  <!-- Nose -->
+  <ellipse cx="40" cy="54" rx="3.5" ry="2.5" fill="#2D2D2D"/>
+
+  <!-- Confident smirk -->
+  <path d="M34 58 Q40 62 46 57" fill="none" stroke="#2D2D2D" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Crown above head -->
+  <!-- Crown base -->
+  <path d="M18 14 L22 4 L28 12 L34 2 L40 10 L46 2 L52 12 L58 4 L62 14 Z" fill="url(#crownGrad)" stroke="#E65100" stroke-width="1"/>
+  <!-- Crown band -->
+  <rect x="18" y="12" width="44" height="5" rx="1" fill="#FFA000" stroke="#E65100" stroke-width="0.8"/>
+  <!-- Crown gems -->
+  <circle cx="28" cy="14.5" r="2" fill="#69F0AE" stroke="#00C853" stroke-width="0.5"/>
+  <circle cx="40" cy="14.5" r="2.5" fill="#69F0AE" stroke="#00C853" stroke-width="0.5"/>
+  <circle cx="52" cy="14.5" r="2" fill="#69F0AE" stroke="#00C853" stroke-width="0.5"/>
+  <!-- Crown glow -->
+  <circle cx="40" cy="14" r="4" fill="#69F0AE" opacity="0.25"/>
+  <circle cx="40" cy="14" r="7" fill="#69F0AE" opacity="0.12"/>
+
+  <!-- Blush (subtle under glasses) -->
+  <ellipse cx="20" cy="54" rx="4" ry="2" fill="#FFB6C1" opacity="0.3"/>
+  <ellipse cx="60" cy="54" rx="4" ry="2" fill="#FFB6C1" opacity="0.3"/>
+</svg>

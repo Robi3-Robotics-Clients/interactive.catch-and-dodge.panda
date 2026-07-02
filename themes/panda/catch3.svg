@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Panda Paw with Heart -->
+  <!-- Shadow -->
+  <ellipse cx="50" cy="94" rx="24" ry="5" fill="#000" opacity="0.15"/>
+  <!-- Main paw pad -->
+  <ellipse cx="50" cy="62" rx="28" ry="26" fill="#1a1a1a"/>
+  <ellipse cx="50" cy="62" rx="28" ry="26" fill="#2a2a2a"/>
+  <!-- Inner paw pad (lighter) -->
+  <ellipse cx="50" cy="65" rx="20" ry="18" fill="#4a4a4a"/>
+  <!-- Toe beans (top) -->
+  <ellipse cx="28" cy="38" rx="10" ry="11" fill="#1a1a1a"/>
+  <ellipse cx="50" cy="30" rx="10" ry="11" fill="#1a1a1a"/>
+  <ellipse cx="72" cy="38" rx="10" ry="11" fill="#1a1a1a"/>
+  <!-- Toe bean inner pads -->
+  <ellipse cx="28" cy="40" rx="6" ry="7" fill="#3a3a3a"/>
+  <ellipse cx="50" cy="32" rx="6" ry="7" fill="#3a3a3a"/>
+  <ellipse cx="72" cy="40" rx="6" ry="7" fill="#3a3a3a"/>
+  <!-- Heart in center of paw -->
+  <path d="M50 74 C50 74, 38 64, 38 57 C38 52, 42 48, 47 48 C50 48, 52 50, 50 52 C48 50, 44 52, 44 57 C44 62, 50 68, 50 74 Z" fill="#F48FB1"/>
+  <path d="M50 74 C50 74, 62 64, 62 57 C62 52, 58 48, 53 48 C50 48, 48 50, 50 52 C52 50, 56 52, 56 57 C56 62, 50 68, 50 74 Z" fill="#EC407A"/>
+  <!-- Heart shine -->
+  <ellipse cx="44" cy="55" rx="2.5" ry="3" fill="#F8BBD0" opacity="0.7"/>
+  <!-- Tiny sparkle on paw -->
+  <g fill="#ffffff" opacity="0.6">
+    <circle cx="22" cy="50" r="1.5"/>
+    <circle cx="78" cy="50" r="1.5"/>
+  </g>
+</svg>

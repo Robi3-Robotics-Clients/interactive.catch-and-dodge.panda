@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 60">
+  <defs>
+    <radialGradient id="gauntletGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#69F0AE" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#69F0AE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gauntletGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#388E3C"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left arm -->
+  <!-- Shoulder patch -->
+  <circle cx="8" cy="10" r="7" fill="#2D2D2D"/>
+  <!-- Shoulder armor -->
+  <ellipse cx="8" cy="10" rx="9" ry="6" fill="#388E3C" stroke="#1B5E20" stroke-width="1"/>
+  <circle cx="8" cy="10" r="2.5" fill="#69F0AE" opacity="0.7"/>
+  <!-- Arm -->
+  <rect x="3" y="10" width="12" height="36" rx="6" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Power gauntlet -->
+  <rect x="1" y="28" width="16" height="18" rx="4" fill="url(#gauntletGrad)" stroke="#1B5E20" stroke-width="1.2"/>
+  <!-- Gauntlet energy lines -->
+  <line x1="4" y1="31" x2="4" y2="43" stroke="#69F0AE" stroke-width="1" opacity="0.7"/>
+  <line x1="9" y1="30" x2="9" y2="44" stroke="#69F0AE" stroke-width="1.2" opacity="0.8"/>
+  <line x1="14" y1="31" x2="14" y2="43" stroke="#69F0AE" stroke-width="1" opacity="0.7"/>
+  <!-- Gauntlet energy nodes -->
+  <circle cx="9" cy="34" r="2" fill="#69F0AE" opacity="0.9"/>
+  <circle cx="9" cy="34" r="3.5" fill="#69F0AE" opacity="0.2"/>
+  <circle cx="9" cy="41" r="1.5" fill="#69F0AE" opacity="0.7"/>
+  <!-- Gauntlet cross bands -->
+  <line x1="2" y1="35" x2="16" y2="35" stroke="#1B5E20" stroke-width="0.8" opacity="0.5"/>
+  <line x1="2" y1="40" x2="16" y2="40" stroke="#1B5E20" stroke-width="0.8" opacity="0.5"/>
+  <!-- Paw -->
+  <ellipse cx="9" cy="50" rx="6" ry="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <ellipse cx="9" cy="51" rx="3" ry="2.5" fill="#F5D6D6"/>
+  <!-- Gauntlet glow aura -->
+  <ellipse cx="9" cy="37" rx="12" ry="14" fill="url(#gauntletGlow)"/>
+
+  <!-- Right arm -->
+  <!-- Shoulder patch -->
+  <circle cx="32" cy="10" r="7" fill="#2D2D2D"/>
+  <!-- Shoulder armor -->
+  <ellipse cx="32" cy="10" rx="9" ry="6" fill="#388E3C" stroke="#1B5E20" stroke-width="1"/>
+  <circle cx="32" cy="10" r="2.5" fill="#69F0AE" opacity="0.7"/>
+  <!-- Arm -->
+  <rect x="25" y="10" width="12" height="36" rx="6" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <!-- Power gauntlet -->
+  <rect x="23" y="28" width="16" height="18" rx="4" fill="url(#gauntletGrad)" stroke="#1B5E20" stroke-width="1.2"/>
+  <!-- Gauntlet energy lines -->
+  <line x1="26" y1="31" x2="26" y2="43" stroke="#69F0AE" stroke-width="1" opacity="0.7"/>
+  <line x1="31" y1="30" x2="31" y2="44" stroke="#69F0AE" stroke-width="1.2" opacity="0.8"/>
+  <line x1="36" y1="31" x2="36" y2="43" stroke="#69F0AE" stroke-width="1" opacity="0.7"/>
+  <!-- Gauntlet energy nodes -->
+  <circle cx="31" cy="34" r="2" fill="#69F0AE" opacity="0.9"/>
+  <circle cx="31" cy="34" r="3.5" fill="#69F0AE" opacity="0.2"/>
+  <circle cx="31" cy="41" r="1.5" fill="#69F0AE" opacity="0.7"/>
+  <!-- Gauntlet cross bands -->
+  <line x1="24" y1="35" x2="38" y2="35" stroke="#1B5E20" stroke-width="0.8" opacity="0.5"/>
+  <line x1="24" y1="40" x2="38" y2="40" stroke="#1B5E20" stroke-width="0.8" opacity="0.5"/>
+  <!-- Paw -->
+  <ellipse cx="31" cy="50" rx="6" ry="5" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+  <ellipse cx="31" cy="51" rx="3" ry="2.5" fill="#F5D6D6"/>
+  <!-- Gauntlet glow aura -->
+  <ellipse cx="31" cy="37" rx="12" ry="14" fill="url(#gauntletGlow)"/>
+</svg>

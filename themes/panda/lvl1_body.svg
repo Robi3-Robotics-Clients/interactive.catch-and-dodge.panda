@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 80">
+  <!-- Neck -->
+  <rect x="22" y="0" width="16" height="10" rx="3" fill="#FFFFFF"/>
+
+  <!-- Body base (white torso) -->
+  <ellipse cx="30" cy="48" rx="24" ry="32" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- Black belly patch -->
+  <ellipse cx="30" cy="52" rx="15" ry="20" fill="#2D2D2D"/>
+
+  <!-- Belly patch highlight -->
+  <ellipse cx="30" cy="48" rx="10" ry="14" fill="#4A4A4A" opacity="0.3"/>
+
+  <!-- Bamboo belly mark -->
+  <line x1="30" y1="40" x2="30" y2="64" stroke="#3D3D3D" stroke-width="1" opacity="0.4"/>
+  <line x1="23" y1="50" x2="37" y2="50" stroke="#3D3D3D" stroke-width="0.8" opacity="0.3"/>
+</svg>
